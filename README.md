@@ -137,3 +137,7 @@ MCP 클라이언트에는 다음과 같이 등록합니다. 경로는 자신의 
 Transform 계층 기반 컷아웃 애니메이션 테스트 툴입니다. Bone weight, 메시 변형, 게임 엔진·Spine 내보내기는 포함하지 않습니다.
 
 기술: React 18 + TypeScript + Vite, HTML Canvas 2D, JSZip.
+
+## 라이선스
+
+[MIT](LICENSE)
